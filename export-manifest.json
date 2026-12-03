@@ -1,0 +1,355 @@
+{
+  "content_sha256": "401c21daec75645acbcac10158c7a6b4b4d5f73237f75fd86b71d015dabf9383",
+  "excluded_path_count": 4,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "role": "export-support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": null
+    },
+    {
+      "bytes": 769,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "2b182d67dbf36c8725e9f438139fd6f9b0161f188cc0294cb574443fae910bb1",
+      "source_blob": "7e905ce636da0a2dcb8ea2fea1b686faf7d85c88"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 900,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "eb81faea165de50241808ac4b5d9d5fb5ad6894c2845e4ee4efa147d308266be",
+      "source_blob": "dddd6379b07150f90244eb6d4c81f91c98b61e11"
+    },
+    {
+      "bytes": 509,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "e4c2c157325a911824cfc432790b64a5d71f6811962718dd0fc748ca4ae5a00c",
+      "source_blob": null
+    },
+    {
+      "bytes": 1426,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "e97d22a69c676e990e175c6deb3a2489362b8858aac39502d5ccdac3c6c87ac7",
+      "source_blob": "7e861be7b8f47a915baccd55598389930b656222"
+    },
+    {
+      "bytes": 249194,
+      "mode": "100644",
+      "path": "elliptic_integral_hodge.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "786afd161fb1f8fb2a72deca2e61378d56d326d20b6c0288c3166e98ebb84b4c",
+      "source_blob": "ce43ff506d73d2e752b6194fa8752642016dca94"
+    },
+    {
+      "bytes": 4247,
+      "mode": "100644",
+      "path": "elliptic_integral_hodge.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "35890d4105b82dddf5eb20a47431e2188f2f316d9dbd33b3a6601d99910f9291",
+      "source_blob": "ccb4ae7972af2c15effc53c80839b8a87b3225ed"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 666,
+      "mode": "100644",
+      "path": "flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "808bbaaf96591c5a2a5f62d63854f10f6761715eb57882fb988e1e887e883718",
+      "source_blob": "d0ac2186273aa32ea84c9c7b710adb6f1de9bb61"
+    },
+    {
+      "bytes": 4720,
+      "mode": "100644",
+      "path": "refs.bib",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "4aa2254cc7c8c5852d50d5e4edebc9a019dcbb53175a76a19e3fa612482ff74f",
+      "source_blob": "d8892180bc284e5a6164bd2884c28a6a058d9d33"
+    },
+    {
+      "bytes": 12468,
+      "mode": "100644",
+      "path": "sections/01-introduction.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "65149bea261748548e0d450ce2af35f48d4914b31920906b250d97c4e6f2460c",
+      "source_blob": "82121254c1f142420ff8d7e9c2f98ec73953ed2a"
+    },
+    {
+      "bytes": 11077,
+      "mode": "100644",
+      "path": "sections/02-kunneth-blocks-and-class-formula.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "ade4a14c708db9eda03be204cb767e09250ff05ddb8fa750bf015cd980fa2e78",
+      "source_blob": "6820981855382a5892110579f203b40adb802091"
+    },
+    {
+      "bytes": 6902,
+      "mode": "100644",
+      "path": "sections/03-balancing.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "f67b01e4c977fbb644d4722f8d07cc4295277981b7a43ac92b27f3fd377771e5",
+      "source_blob": "133619bdc8f916c095d2669a682becd33c12b724"
+    },
+    {
+      "bytes": 11367,
+      "mode": "100644",
+      "path": "sections/04-free-row-and-separation.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "2cb3fff4f3e911c486d133c32a0c3d3d2f5e8907718edaecd2f385bb80c23815",
+      "source_blob": "83184a735a2ea319fc4468fd5a245ee19a8b9352"
+    },
+    {
+      "bytes": 8487,
+      "mode": "100644",
+      "path": "sections/05-all-degrees.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "c16c78db24e048e36a1f69676945222f162771a6b2f1bbfe13b95a40c2f826de",
+      "source_blob": "62754ceec1bd3c952d319e0df825ca0201f1a5bb"
+    },
+    {
+      "bytes": 22628,
+      "mode": "100644",
+      "path": "sections/05a-four-curve-powers.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "a7e4199ad8108430a97249cf08e39b44a366491229ee0d4fb965049e3d92c107",
+      "source_blob": "68ff9970fddf702e8731ef4f196c9bcb77791e49"
+    },
+    {
+      "bytes": 20161,
+      "mode": "100644",
+      "path": "sections/06-tree-criterion-and-fixed-prime-generators.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "fa9f2853a52ff4a7222dc6a4eb11ce408d9777043dfbdd710db991d9519a9909",
+      "source_blob": "f20fc7c962152b411190863aeea99889cc5ba306"
+    },
+    {
+      "bytes": 7817,
+      "mode": "100644",
+      "path": "sections/07-correspondence-closure.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "c155ac5bc5377a6a62af4199fb11cefdd9b3303baeb2bef14c5970ede88cafde",
+      "source_blob": "22becbfdc0866080f9de4ce3087ea2c06d0edc87"
+    },
+    {
+      "bytes": 6033,
+      "mode": "100644",
+      "path": "sections/10-computational-checks.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "3acdb560012030a833a649f12d1db59f292842e85b43084d8e6d1a169ec6cc03",
+      "source_blob": "a94e9a614299d656b837d17cb7bf89bb13dbc947"
+    },
+    {
+      "bytes": 6816,
+      "mode": "100644",
+      "path": "sections/11-open-problems.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "d92a5e7d29798bcc2e8737d0be86b9d5fd40183c685e9f43511049162fb4555a",
+      "source_blob": "318732d02dd70d193e88c40662ec60d6d82fec1b"
+    },
+    {
+      "bytes": 7237,
+      "mode": "100644",
+      "path": "sections/12-eight-slot-examples.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "64494bd2ce375b4b9e8c7939d05b0e1d1f898758a8d3010d455773864d89f3cb",
+      "source_blob": "b6ceab5ddc7ad014277b6f401ca928389b3b4a65"
+    },
+    {
+      "bytes": 1882,
+      "mode": "100644",
+      "path": "verification/README.md",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f489ce79b1d683ac0c6c8188e84340ded2e2ffea8e91628bce87a03347a05b96",
+      "source_blob": "6211d8b013037e065ab3e8d0d2c65d3a768f6b72"
+    },
+    {
+      "bytes": 720,
+      "mode": "100644",
+      "path": "verification/checks/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "a00f7192fd0fbf44e76cc19594d8a19b6b703407018d102f257ad4059b794b43",
+      "source_blob": "2bd2c1179903a008154f1663264621b6e4e2f9ba"
+    },
+    {
+      "bytes": 2568,
+      "mode": "100644",
+      "path": "verification/checks/balancing-independent.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "2d2f7592decf084b2ab21e3ad88ac7c2ab7a4b46af8bb7672dbc26b72bde4ada",
+      "source_blob": "bb6379632a643371d9a4a9964f17930f2778fa94"
+    },
+    {
+      "bytes": 540,
+      "mode": "100644",
+      "path": "verification/checks/balancing-independent.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "203698439c6731d4dead6aae3ac97cddca2ce5d2aea621ee4913486a1d82f2a2",
+      "source_blob": "81450f8c1727173e32abab8ad7adfde8f984f1b0"
+    },
+    {
+      "bytes": 6340,
+      "mode": "100644",
+      "path": "verification/checks/clustered-sextets.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "113fdc5d9eb86391d57a2f42270ae67a475f1e7c328a8ac8bf40629e3289f66f",
+      "source_blob": "918be98096ac56505706089e5592fae37995f90c"
+    },
+    {
+      "bytes": 1949,
+      "mode": "100644",
+      "path": "verification/checks/four-type-powers.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "a4ed782298763b7d2684e6a32832049d8289ee396b733077926d4b69d68804b5",
+      "source_blob": "6926ed18163e7f6ae013f478ac1e3a4b60a69147"
+    },
+    {
+      "bytes": 327,
+      "mode": "100644",
+      "path": "verification/checks/four-type-powers.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "2efd5356f0b342d9a046517ba2a3bc67306f4bdb17a80caffab9a74482aad56b",
+      "source_blob": "68f0a9e3dfdd32a8ae9370cac3beb1163818f00f"
+    },
+    {
+      "bytes": 5020,
+      "mode": "100644",
+      "path": "verification/checks/free-row-generation.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "c8db66a5750740565c7c9ce01c84bac0fc9fe8b4c7c415d323f0d94401ebd8ca",
+      "source_blob": "6062d4c1c33a0d23d580fe8415dcdc26557c4808"
+    },
+    {
+      "bytes": 771,
+      "mode": "100644",
+      "path": "verification/checks/free-row-generation.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "b44482a52173bff8767c418215a012bbebc66df23824d1f4607d21b1be2d8395",
+      "source_blob": "68eeefa1bf170f4355cdc5f29b3f5c03e6169a27"
+    },
+    {
+      "bytes": 517,
+      "mode": "100644",
+      "path": "verification/evidence.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "04a29a9e676515d8b98e7540fcf1e039c990a0761bac8809307d1b4913e778de",
+      "source_blob": "eb7cfaad2dbf12ddd53849636f5db4d7cec032b4"
+    },
+    {
+      "bytes": 1499,
+      "mode": "100644",
+      "path": "verification/lint_tex_spacing.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "511eb6837ec3b59769f4a2e3d76a9658403907f270246e9d739bec1afcc345e0",
+      "source_blob": "d6940a870427fa412f6e8309387f9cf9f6a6a0ea"
+    },
+    {
+      "bytes": 338,
+      "mode": "100644",
+      "path": "verification/octet/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "9daf656988493c08e2cd09a4904e9b38890801d815c40532fa7abc1b55047d63",
+      "source_blob": "30d8f3dd1fc7118ba61906d7ed326d14d4a72d68"
+    },
+    {
+      "bytes": 9298,
+      "mode": "100644",
+      "path": "verification/octet/octet-depth.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "983541ba4f7e25bd763b37884717c38035077bf47976b850aa80ee806a891506",
+      "source_blob": "21b6d578319eee65b1dc2df2d5fcc743dd71da99"
+    },
+    {
+      "bytes": 1318,
+      "mode": "100644",
+      "path": "verification/octet/octet-depth.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1d48e5f12b3f054e104a2221a51abe50e19aa19a3869b014dda7db3786469f6d",
+      "source_blob": "a56ebf7cc4301cd70741d1557dd1e9725fc34636"
+    },
+    {
+      "bytes": 5680,
+      "mode": "100644",
+      "path": "verification/octet/quartet-transfer.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1722f4e9a127f0c2a0367df6eee56d68f4dcc80602be3c9e0b99c8f0fae3faae",
+      "source_blob": "7146891639b95b7514a11cdc42803e793435044d"
+    },
+    {
+      "bytes": 507,
+      "mode": "100644",
+      "path": "verification/octet/quartet-transfer.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "9680712d89980e258c6d32d24a69a9759581136fffbb44693c4f89eb87ea90c7",
+      "source_blob": "08634f59f6356a4ae8d5eda5595c154206b6485d"
+    }
+  ],
+  "github": "tavisrudd/elliptic-integral-hodge",
+  "main_sources": [
+    "elliptic_integral_hodge.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "elliptic-integral-hodge",
+  "schema_version": 1
+}
