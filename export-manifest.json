@@ -1,5 +1,5 @@
 {
-  "content_sha256": "4fb7188ea1e31d0b208f41996b1f102603d8f6055bdcf7785d3b1741b87dced3",
+  "content_sha256": "266c988078a5fcb6deb5589e448d1366319f9f96b7a5fac5b8ca1a9def60874d",
   "excluded_path_count": 3,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "dfa8bdebbd1b4aaa8bfb7ebb3237f27c4b2762187253e69d2d6b403fb290fe14",
+      "sha256": "039d5485513c7826bfc400da6b5b433a581bd81d17d4be37c77d73ff06550f32",
       "source_blob": null
     },
     {
@@ -218,13 +218,13 @@
       "source_blob": "bb698ed4a125b27c72638a0405ddc8907105daa7"
     },
     {
-      "bytes": 7750,
+      "bytes": 7702,
       "mode": "100644",
       "path": "verification/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "7fef749b7204bcc9e9f3e55a0b9b605fc97d50001cfe5943c39a8c674bf930ba",
-      "source_blob": "e4aee594fc16a49765bb2666ad457da366a9e3f0"
+      "sha256": "3a24a7e1e543d10e8c048eab2bae9693cdfd7755d11b5af98cb448f4145c8ec9",
+      "source_blob": "ab372fd830cbb766b99f496ee3c9e4af562578bc"
     },
     {
       "bytes": 1323,
