@@ -104,7 +104,7 @@ fails on LaTeX warnings.
   [`sections/`](sections/) and the bibliography in `refs.bib`.
 - [`verification/`](verification/) contains the appendix certificate and the
   supplementary checks with their SHA-256 manifests.
-- `flake.nix` and `flake.lock` specify the build environment.
+- `toolchain/flake.nix` and `toolchain/flake.lock` specify the build environment.
 - `.zenodo.json` contains the deposit metadata.
 
 ## AI assistance
