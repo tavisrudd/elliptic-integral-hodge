@@ -1,5 +1,5 @@
 {
-  "content_sha256": "b26c42b17c0f214970b3cde18a803ce95514417bd1bb3491888ac59eb4451195",
+  "content_sha256": "cccd8bafa408b96af8a9531bf3dac981ce1bd308cbb4b17aa7411b36575aa328",
   "excluded_path_count": 3,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,44 +52,44 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "4dac936deeefa685bb185dc1c661ff7b02a9202313d8af9dafd583067f42db16",
+      "sha256": "b6c04a3a7bdc12fad907d3ee73d46fd7b3dc1f8f6afe35d2f13fa7e1e23b0073",
       "source_blob": null
     },
     {
-      "bytes": 6721,
+      "bytes": 6720,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "5225fa497c5f16f1da22b1b90e993c5d949ffb0e0eb2a1c7124d6c35ba69d28f",
-      "source_blob": "283d1a5cf7188709361953a8f6f3a40c3b17e2b8"
+      "sha256": "9788fd7261e51212c2fbcbc708b544812adffc35f1f305402a9dc16b4e5e3924",
+      "source_blob": "72bc68c363aca2baf52f803599f30b559d2057f7"
     },
     {
-      "bytes": 389187,
+      "bytes": 389149,
       "mode": "100644",
       "path": "elliptic_integral_hodge.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "d9074359ceea1474686c7350f55948ce52cb709fe0af9d2a93c5cf106a963999",
-      "source_blob": "5c0d73ad6c87e83798e5b6095cc2bb980e1ae8cb"
+      "sha256": "1e15326e1b2efe876585b66ef03790c5ba7e1ad66601606dffed5b2be601c1f7",
+      "source_blob": "87caea77a8689b136327b069c033796c8a310989"
     },
     {
-      "bytes": 4476,
+      "bytes": 4475,
       "mode": "100644",
       "path": "elliptic_integral_hodge.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "0fd4b9596aebe12e3dc508bea6ae614e6a045c787c2b135d92c97f0bf6322b9c",
-      "source_blob": "b117d6d11b65d34deb2cf9f19a6421a205c1db68"
+      "sha256": "521ec895a8490f2ecb011d28e7a583a8309b0b3e16d2d25be216e6d94652e741",
+      "source_blob": "a4e175fdde231116b8a78273848dae151c629480"
     },
     {
-      "bytes": 5345,
+      "bytes": 5631,
       "mode": "100644",
       "path": "refs.bib",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "6f5caa6a57f66b68477bc284e60c2e57561ad1ee845a2740f083e7523f340fe1",
-      "source_blob": "0b3ddb6570599bf8e0356a09885b6f7d4b97042a"
+      "sha256": "a49fff95811c9a0244c07004a75e5bb82490c323c78e6629b15970db534f0e29",
+      "source_blob": "cc2d5d08cb7183df02a7818dc13368c066655325"
     },
     {
       "bytes": 14228,
